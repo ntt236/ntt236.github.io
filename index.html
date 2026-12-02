@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Thanh Triều (@ntt236) — Full-Stack Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Nguyễn Thanh Triều (ntt236) — Full-Stack & Frontend Developer specializing in Next.js, React, TypeScript, Node.js, Supabase, and AI-powered web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <!-- <span class="brand-dot"></span> -->
+        <!-- <span>ntt236<span class="accent">.dev</span></span> -->
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#experience" data-i18n="nav_exp">Experience</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="btn-ghost" type="button" title="Switch language">VI / EN</button>
+        <a href="assets/NGUYEN_THANH_TRIEU_CV.docx" download class="btn-primary btn-sm" data-i18n="nav_cv">Download
+          CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-content">
+        <!-- <div class="status-pill">
+          <span class="pulse"></span>
+          <span data-i18n="hero_badge">Available for Intern</span>
+        </div> -->
+        <h1>
+          <span data-i18n="hero_hi">Hi, I'm</span>
+          <span class="gradient-text">Nguyễn Thanh Triều</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero_role">
+          Full-Stack & Frontend Developer · Software Engineering @ VKU (Da Nang, Vietnam)
+        </p>
+        <p class="hero-desc" data-i18n="hero_desc">
+          Building responsive, production-ready web applications with Next.js, React, TypeScript, Node.js, Supabase
+          &amp; AI integrations.
+          Passionate about clean architecture, security, and real-world product delivery.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary" data-i18n="cta_projects">Explore Projects</a>
+          <a href="assets/NGUYEN_THANH_TRIEU_CV.docx" download class="btn-secondary" data-i18n="cta_cv">Download Updated
+            CV (.docx)</a>
+          <a href="https://github.com/ntt236" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub @ntt236
+            ↗</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-num" id="statRepos">27</span>
+            <span class="stat-label" data-i18n="stat_repos">Public Repositories</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4+</span>
+            <span class="stat-label" data-i18n="stat_live">Live / Production Apps</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2025</span>
+            <span class="stat-label" data-i18n="stat_award">Robocar Honorable Mention</span>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="hero-visual">
+        <div class="avatar-frame">
+          <img src="assets/avatar.jpg" alt="Nguyễn Thanh Triều" class="avatar-img" />
+          <div class="avatar-badge">
+            <span class="mono">@ntt236</span>
+            <span>Da Nang, VN</span>
+          </div>
+        </div>
+      </div> -->
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-head">
+        <span class="section-tag">01 / PROFILE</span>
+        <h2 data-i18n="about_title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card">
+          <h3 data-i18n="about_who">Developer Profile</h3>
+          <p data-i18n="about_p1">
+            Software Engineering student at <strong>Vietnam-Korea University of Information and Communication Technology
+              (VKU)</strong> (Sep 2023 – Present) with practical industry experience as a Remote Frontend Developer at
+            <strong>SEATEKS Applied Technology Co., Ltd</strong>.
+          </p>
+          <p data-i18n="about_p2">
+            I specialize in end-to-end web development — from crafting responsive UIs in Next.js/React and Tailwind CSS
+            to designing secure REST APIs with Express, PostgreSQL/Supabase, JWT authentication, and integrating
+            OpenAI/Gemini AI models.
+          </p>
+        </div>
+        <div class="glass-card info-list">
+          <h3 data-i18n="about_quick">Quick Details</h3>
+          <ul>
+            <li><span>Location</span><strong>Da Nang City, Vietnam</strong></li>
+            <li><span>University</span><strong>VKU — Software Engineering</strong></li>
+            <li><span>Email</span><strong><a
+                  href="mailto:nguyenthanhtrieu236@gmail.com">nguyenthanhtrieu236@gmail.com</a></strong></li>
+            <li><span>Phone</span><strong><a href="tel:+84916167048">(+84) 916 167 048</a></strong></li>
+            <li><span>Language</span><strong>Vietnamese (Native), English (B1)</strong></li>
+            <li><span>Award</span><strong>Robocar Innovation Competition 2025</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <span class="section-tag">02 / TECH STACK</span>
+        <h2 data-i18n="skills_title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="glass-card skill-group">
+          <h3>Frontend</h3>
+          <div class="chips">
+            <span class="chip">Next.js</span>
+            <span class="chip">React.js</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">Tailwind CSS</span>
+            <span class="chip">Redux Toolkit</span>
+            <span class="chip">RxJS</span>
+            <span class="chip">Radix UI / shadcn</span>
+            <span class="chip">GSAP</span>
+          </div>
+        </div>
+        <div class="glass-card skill-group">
+          <h3>Backend &amp; Security</h3>
+          <div class="chips">
+            <span class="chip">Node.js</span>
+            <span class="chip">Express.js</span>
+            <span class="chip">RESTful APIs</span>
+            <span class="chip">JWT &amp; httpOnly Cookies</span>
+            <span class="chip">Helmet &amp; Rate Limiting</span>
+            <span class="chip">Zod Validation</span>
+            <span class="chip">PL/pgSQL</span>
+          </div>
+        </div>
+        <div class="glass-card skill-group">
+          <h3>Database &amp; Cloud</h3>
+          <div class="chips">
+            <span class="chip">PostgreSQL (Supabase)</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">Vercel</span>
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">Postman</span>
+            <span class="chip">Linux</span>
+          </div>
+        </div>
+        <div class="glass-card skill-group">
+          <h3>AI, Web3 &amp; Mobile</h3>
+          <div class="chips">
+            <span class="chip">OpenAI API</span>
+            <span class="chip">Google Gemini API</span>
+            <span class="chip">Solidity / Truffle</span>
+            <span class="chip">MetaMask / Web3</span>
+            <span class="chip">Kotlin (Android)</span>
+            <span class="chip">PayPal Integration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head row-between">
+        <div>
+          <span class="section-tag">03 / WORK &amp; REPOSITORIES</span>
+          <h2 data-i18n="proj_title">Featured Projects</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+          <button class="filter-btn" data-filter="ai" type="button">AI / EdTech</button>
+          <button class="filter-btn" data-filter="web3" type="button">Web3 / Cloud</button>
+          <button class="filter-btn" data-filter="mobile" type="button">Mobile</button>
+        </div>
+      </div>
+
+      <div id="featuredGrid" class="projects-grid"></div>
+
+      <div class="subhead">
+        <h3 data-i18n="other_repos">All Public GitHub Repositories</h3>
+        <a href="https://github.com/ntt236?tab=repositories" target="_blank" rel="noopener noreferrer"
+          class="mono link-accent">github.com/ntt236 ↗</a>
+      </div>
+      <div id="reposGrid" class="repos-grid"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <span class="section-tag">04 / TIMELINE</span>
+        <h2 data-i18n="exp_title">Experience &amp; Education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item glass-card">
+          <div class="tl-meta">
+            <span class="tl-date">Jun 2025 – Aug 2025</span>
+            <span class="tl-badge">Internship / Remote</span>
+          </div>
+          <h3>Frontend Developer — SEATEKS Applied Technology Co., Ltd</h3>
+          <p class="tl-sub">Project: Fresh Seafood E-Commerce Web Application</p>
+          <ul>
+            <li>Developed responsive e-commerce UI components using Next.js and reusable component patterns.</li>
+            <li>Integrated RESTful APIs via Axios and managed reactive application state with RxJS.</li>
+            <li>Collaborated with backend &amp; UI/UX teams, handling form validation and cross-device debugging.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item glass-card">
+          <div class="tl-meta">
+            <span class="tl-date">Sep 2023 – Present</span>
+            <span class="tl-badge">University</span>
+          </div>
+          <h3>B.Eng. in Software Engineering — Vietnam-Korea University (VKU)</h3>
+          <p class="tl-sub">Da Nang City, Vietnam</p>
+          <ul>
+            <li>Focused on Full-Stack Web Engineering, Cloud Computing, Mobile Development, and AI Product Development.
+            </li>
+            <li>Honorable Mention — Robocar Innovation Competition 2025.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact-box glass-card">
+        <div>
+          <span class="section-tag">05 / GET IN TOUCH</span>
+          <h2 data-i18n="contact_title">Let's Build Something Together</h2>
+          <p data-i18n="contact_desc">
+            Open to Frontend / Full-Stack Developer internships, junior roles, and freelance web projects.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:nguyenthanhtrieu236@gmail.com" class="btn-primary">nguyenthanhtrieu236@gmail.com</a>
+          <a href="https://github.com/ntt236" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub:
+            ntt236</a>
+          <a href="assets/NGUYEN_THANH_TRIEU_CV.docx" download class="btn-ghost" data-i18n="cta_cv">Download CV
+            (.docx)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Nguyễn Thanh Triều (@ntt236). Built with clean HTML/CSS/JS.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
